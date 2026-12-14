@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurel Comet · The electric grand tourer designed in Coventry</title>
+<meta name="description" content="Aurel Comet: a 610 km electric grand tourer with a retro-futurist body, designed in Coventry. Configure your colour and battery and reserve a build slot.">
+<meta name="theme-color" content="#0b0907">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/index-DAV4xaGg.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CVrcYY_k.css">
+<link rel="canonical" href="https://aurel-comet-soheil.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aurel Comet">
+<meta property="og:title" content="Aurel Comet | Website by Soheil Sohrabi">
+<meta property="og:description" content="Electric GT launch site with a Three.js light tunnel and configurator.">
+<meta property="og:url" content="https://aurel-comet-soheil.netlify.app/">
+<meta property="og:image" content="https://soheilsohrabi.com/assets/og/aurel-comet.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aurel Comet website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aurel Comet | Website by Soheil Sohrabi">
+<meta name="twitter:description" content="Electric GT launch site with a Three.js light tunnel and configurator.">
+<meta name="twitter:image" content="https://soheilsohrabi.com/assets/og/aurel-comet.jpg">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Aurel home"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2 22 21H2L12 2Zm0 6-5 10h10L12 8Z" fill="currentColor"/></svg>Aurel</a>
+  <nav aria-label="Main"><a href="#features">Features</a><a href="#build">Build yours</a><a href="#faq">FAQ</a></nav>
+  <a class="pill" href="#build">Reserve ↗</a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <canvas id="tunnel" aria-hidden="true"></canvas>
+  <h1 class="mega" aria-label="Aurel Comet, an electric grand tourer"><span aria-hidden="true">FUTURISTIC</span></h1>
+  <div class="car-wrap" id="heroCar"><img src="/img/car.webp" alt="Aurel Comet in Solar orange, three-quarter front view" width="847" height="455"></div>
+  <div class="hero-low">
+    <dl class="stats">
+      <div><dt>0–100 km/h</dt><dd><span data-count="2.9" data-dec="1">2.9</span> s</dd></div>
+      <div><dt>WLTP range</dt><dd><span data-count="610">610</span> km</dd></div>
+      <div><dt>10–80% charge</dt><dd><span data-count="18">18</span> min</dd></div>
+    </dl>
+    <div class="hero-copy">
+      <p class="kicker">Aurel Comet · Electric GT</p>
+      <p>A two-seat grand tourer with a hand-finished aluminium body, built in batches of 40 in Coventry.</p>
+      <a class="btn" href="#build">Configure and reserve ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="features" id="features">
+  <div class="wrap split">
+    <div>
+      <h2><em>Smart features</em> for the long way home</h2>
+      <p class="lede">The Comet is built around one idea: a fast car you can drive for six hours without feeling it. Air suspension reads the road 200 times a second and the cabin stays at 62 dB at 110 km/h.</p>
+      <div class="bars">
+        <div class="bar"><span>Electric powertrain efficiency</span><b>94%</b><i style="--v:94%"></i></div>
+        <div class="bar"><span>Motorway assist coverage</span><b>80%</b><i style="--v:80%"></i></div>
+      </div>
+    </div>
+    <figure class="shot tilt"><img src="/img/side.webp" alt="Side detail of the Comet's orange body and chrome vent" width="700" height="631" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="greener">
+  <div class="wrap">
+    <h2 class="center">Driving made <em>smarter, safer, greener</em></h2>
+    <div class="cards">
+      <article class="card"><span class="ico">⚡</span><h3>Twin-motor drive</h3><p>Two motors, 480 kW combined. The rear one decouples on the motorway to save charge.</p></article>
+      <article class="card"><span class="ico">◎</span><h3>Eight-camera awareness</h3><p>Lane keeping, adaptive cruise and blind-spot braking come as standard, not as a pack.</p></article>
+      <article class="card"><span class="ico">♻</span><h3>Recycled aluminium</h3><p>The body panels use 70% recycled aluminium and the seats are trimmed in plant-tanned leather.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="build" id="build">
+  <div class="wrap">
+    <h2>Build your <em>Comet</em></h2>
+    <div class="config">
+      <div class="stage3d" id="stage3d">
+        <div class="turn" id="turn"><img id="cfgCar" src="/img/car.webp" alt="Your configured Comet" width="847" height="455"></div>
+        <div class="floor"></div>
+      </div>
+      <form class="panel" id="cfg" novalidate>
+        <fieldset>
+          <legend>Paint <span id="paintName"></span></legend>
+          <div class="swatches" id="swatches"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Battery</legend>
+          <div class="opts" id="batteries"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Options</legend>
+          <label class="check"><input type="checkbox" name="assist"> Motorway Assist+ <span>£3,200</span></label>
+          <label class="check"><input type="checkbox" name="wheels"> 21" forged wheels <span>£2,400</span></label>
+        </fieldset>
+        <div class="total"><span>Price from</span><b id="total"></b></div>
+        <div class="reserve" id="reserve">
+          <label>Full name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <p class="err" id="err" role="alert"></p>
+          <button class="btn full" type="submit">Reserve a build slot</button>
+          <p class="fine">No payment today. We email you a secure link for the £500 refundable deposit.</p>
+        </div>
+        <div class="done" id="done" hidden></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="insights">
+  <div class="wrap split rev">
+    <figure class="shot tilt"><img src="/img/front.webp" alt="Close-up of the Comet's chrome headlamp and grille" width="809" height="631" loading="lazy"></figure>
+    <div>
+      <h2><em>Future mobility</em>, without the screen overload</h2>
+      <p class="lede">One 12-inch display, physical climate buttons and a head-up display that shows only speed, the next turn and charge. Driver assistance learns your following distance and keeps it.</p>
+      <dl class="mini">
+        <div><dt>Head-up display</dt><dd>14"</dd></div>
+        <div><dt>Charging</dt><dd>350 kW</dd></div>
+        <div><dt>Warranty</dt><dd>8 yrs</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2 class="center">Questions before you <em>reserve</em></h2>
+    <div class="qs">
+      <details><summary>When will the first cars be delivered?</summary><p>The first batch of 40 is planned for spring 2028. Your reservation number sets your place in the queue.</p></details>
+      <details><summary>Is the deposit refundable?</summary><p>Yes, in full, at any time until you sign the final order. We return it to the card you paid with within ten working days.</p></details>
+      <details><summary>Where can I see the car?</summary><p>The prototype is in our studio in Coventry's Canal Basin. Book a viewing once you've reserved.</p></details>
+      <details><summary>Can I charge it at home?</summary><p>Yes. On a 7 kW wallbox the long-range battery fills overnight, about 15 hours from empty.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Ready to drive <em>the future?</em></h2>
+    <a class="btn" href="#build">Configure your Comet ↗</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><b>Aurel Motors</b> · Canal Basin, Coventry · hello@aurel-motors.example · A concept project, not a real car company.</p>
+    <p class="credit">Car imagery and layout from <a href="https://www.figma.com/community/file/1560542192304833133" rel="noopener">“3D Car Website Design | Free use”</a> by Uttam Vora, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. Built by <a href="https://soheilsohrabi.com">Soheil Sohrabi</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
